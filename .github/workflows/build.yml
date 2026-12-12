@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   linux_nix:
-    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@6388127ba94a35d69b1efc20d18291ffa7ccc373 # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@8a26e916cf0843dae69ef0e14e1ef501d2919742 # main
 
   windows_x86:
     name: Build Windows ${{ matrix.config.arch }}
